@@ -1,0 +1,13 @@
+{
+  "name": "smart-garden-iot",
+  "version": "1.0.0",
+  "description": "Smart Garden IoT Web Application with compiled Vite React frontend & native Node backend",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "cd my-project && npm run dev",
+    "build": "cd my-project && npm run build"
+  },
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,97 @@
+[
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "10:14:49 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "10:10:26 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "10:10:04 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "10:05:41 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "10:05:19 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "10:00:56 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "10:00:34 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "09:56:11 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "09:55:49 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "09:51:26 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "09:51:04 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "09:46:41 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "09:46:19 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "09:41:56 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "09:41:34 PM"
+  },
+  {
+    "type": "danger",
+    "msg": "EMERGENCY ALERT: Soil flooded (3815 > 3800). Pump deactivated automatically.",
+    "time": "09:37:11 PM"
+  },
+  {
+    "type": "warning",
+    "msg": "AUTO-WATERING: Dry soil (1190 < 1200). Emergency pump activated.",
+    "time": "09:36:48 PM"
+  },
+  {
+    "type": "success",
+    "msg": "Node.js server system started successfully.",
+    "time": "09:34:42 PM"
+  },
+  {
+    "type": "success",
+    "msg": "Node.js server system started successfully.",
+    "time": "12:00:00"
+  }
+]
